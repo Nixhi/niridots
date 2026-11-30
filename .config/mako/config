@@ -1,7 +1,7 @@
 # ~/.config/mako/config
 
 ## Include
-include = ~/.config/mako/themes/catppuccin/mocha.conf
+include=~/.config/mako/themes/catppuccin/mocha.conf
 
 ## General
 markup=1
