@@ -12,6 +12,11 @@
       </object>
     </child>
     <child>
+      <object class="GtkMenuItem" id="logout">
+        <property name="label">&#xf08b;  Logout</property>
+      </object>
+    </child>
+    <child>
       <object class="GtkMenuItem" id="reboot">
         <property name="label">&#xf01e;  Reboot</property>
       </object>

@@ -53,6 +53,7 @@
         "menu-actions": {
             "lock": "swaylock --daemonize",
             "suspend": "loginctl suspend",
+            "logout": "loginctl kill-user $USER",
             "reboot": "loginctl reboot",
             "shutdown": "loginctl poweroff"
         }
