@@ -1,0 +1,60 @@
+// ~/config/waybar/config.jsonc
+
+{
+    "position": "top",
+    "layer": "top",
+    "height": 35,
+    "margin-top": 0,
+    "margin-left": 4,
+    "margin-right": 4,
+    "reload_style_on_change": true,
+    
+    "modules-left": [
+        "niri/workspaces"
+    ],
+    
+    "modules-center": [
+        "clock"
+    ],
+    
+    "modules-right": [
+        "custom/power"
+    ],
+    
+    // Modules configuration
+    "niri/workspaces": {
+        "format": "{icon}"
+        "ignore-workspaces": ["^([6-9]|[1-9][0-9]+)$"]
+    },
+    "clock": {
+        "interval": 60,
+        "format": "{:%H:%M | %d.%m}",
+        "tooltip-format": "<tt>{calendar}</tt>",
+        "calendar": {
+            "mode": "month",
+            "format": {
+                "months": "<span color='#cba6f7'><b>{}</b></span>",
+                "weekdays": "<span color='#89b4fa'><b>{}</b></span>",
+                "days": "<span color='#cba6f4'><b>{}</b></span>",
+                "today": "<span color='#f38ba8'><b>{}</b></span>"
+            }
+        },
+        "actions": {
+            "on-click-right": "mode",
+            "on-scroll-up": "shift_up",
+            "on-scroll-down": "shift_down"        
+        }
+    },
+    "custom/power": {
+        "format": "\uf011",
+        "tooltip": false,
+        "menu": "on-click",
+        "menu-file": "~/.config/waybar/menus/power-menu.xml",
+        "menu-actions": {
+            "lock": "swaylock --daemonize",
+            "suspend": "loginctl suspend",
+            "reboot": "loginctl reboot",
+            "shutdown": "loginctl poweroff"
+        }
+    }
+}
