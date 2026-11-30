@@ -8,6 +8,9 @@ spawn-at-startup "swayidle"
 // Panel (shell)
 spawn-at-startup "waybar"
 
+// Notify
+spawn-at-startup "mako"
+
 /* --- Other --- */
 
 // Clipboard
