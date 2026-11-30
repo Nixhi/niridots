@@ -18,4 +18,4 @@ spawn-at-startup "wl-paste" "--type" "text" "--watch" "cliphist" "store"
 spawn-at-startup "wl-paste" "--type" "image" "--watch" "cliphist" "store"
 
 // Wallpapers
-spawn-sh-at-startup "swaybg -i ~/.config/wallpapers/ShadedLandscape.png.jpg"
+spawn-sh-at-startup "swaybg -i ~/.config/wallpapers/ShadedLandscape.png"

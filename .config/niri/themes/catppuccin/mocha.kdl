@@ -1,7 +1,5 @@
 // ~/.config/niri/catppuccin/mocha.kdl
 
-/* -- General -- */
-
 layout {
     tab-indicator {
         active-color "#CBA6F7"
@@ -30,8 +28,3 @@ recent-windows {
 overview {
     backdrop-color "#181825"
 }
-
-/* -- Other -- */
-
-// Wallpapers
-spawn-sh-at-startup "swaybg -i ~/.config/wallpapers/NightCity.jpg"
