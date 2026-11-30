@@ -1,0 +1,37 @@
+// ~/.config/niri/catppuccin/mocha.kdl
+
+/* -- General -- */
+
+layout {
+    tab-indicator {
+        active-color "#CBA6F7"
+        inactive-color "#45475A"
+        urgent-color "#F38BA8"
+    }
+    focus-ring { 
+        active-color "#CBA6F7"
+        inactive-color "#45475A"
+        urgent-color "#F38BA8"
+    }
+    border {
+        active-color "#CBA6F7"
+        inactive-color "#45475A"
+        urgent-color "#F38BA8"
+    }
+}
+
+recent-windows {
+    highlight {
+        active-color "#CBA6F7"
+        urgent-color "#F38BA8"
+    }
+}
+
+overview {
+    backdrop-color "#181825"
+}
+
+/* -- Other -- */
+
+// Wallpapers
+spawn-sh-at-startup "swaybg -i ~/.config/wallpapers/NightCity.jpg"

@@ -1,0 +1,18 @@
+// ~/.config/niri/Utils.kdl
+
+/* --- General --- */
+
+// Idle daemon
+spawn-at-startup "swayidle"
+
+// Panel (shell)
+spawn-at-startup "waybar"
+
+/* --- Other --- */
+
+// Clipboard
+spawn-at-startup "wl-paste" "--type" "text" "--watch" "cliphist" "store"
+spawn-at-startup "wl-paste" "--type" "image" "--watch" "cliphist" "store"
+
+// Wallpapers
+spawn-sh-at-startup "swaybg -i ~/.config/wallpapers/ShadedLandscape.png.jpg"

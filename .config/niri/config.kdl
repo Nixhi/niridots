@@ -1,76 +1,70 @@
 // ~/.config/niri/config.kdl
 
-/* --- General --- */
+/* General */
 
-// Include files
-include "launch.kdl"
+// Include
+include "themes/catppuccin/mocha.kdl"
+include "extra/launch.kdl"
 
-// Hide headers
+// Hide CSD
 prefer-no-csd
 
-// Blur
-blur {
-    off
-}
-
-// Input
-input {
-    focus-follows-mouse
-}
-
-// Animations
 animations {
-
-    // Status
     on
     
-    // Window resize
+    window-open {
+        spring damping-ratio=1.0 stiffness=1250 epsilon=0.0001
+    }
     window-resize {
         off
     }
-  
-    // Workspace switch
     workspace-switch {
-        
-        // Spring
         spring damping-ratio=1.5 stiffness=1000 epsilon=0.0001
     }
 }
 
-// Layout
 layout {
-
-    // Gaps
     gaps 6
     
-    // Shadow
     shadow {
         off
     }
-
-    // Focus Ring #13C299
+    tab-indicator {
+        on
+        place-within-column
+    }
     focus-ring { 
         off
-        width 3
-        active-color "#FF4500"
-        inactive-color "#242424"
+        width 4
     }
-
-    // Border #13C299
     border {
         on
-        width 3
-        active-color "#FF4500"
-        inactive-color "#242424"
+        width 4
     }
 }
 
-// Hotkeys window
-hotkey-overlay {
-    skip-at-startup
+recent-windows {
+    on
+    highlight {
+        padding 30
+    }
 }
 
-// Key binds
+overview {
+    workspace-shadow {
+        off
+    }
+}
+
+hotkey-overlay {
+    skip-at-startup
+    hide-not-bound
+}
+
+blur {
+    off
+}
+
 binds {
     
     /* Programs */
@@ -85,8 +79,10 @@ binds {
     Mod+E repeat=false hotkey-overlay-title="Run an Launcher" { spawn-sh "rofi -show drun"; }
     
     // Emoji
-    Mod+Period repeat=false hotkey-overlay-title="Open emoji panel" { spawn-sh "rofi -show emoji"; }
+    Mod+Period repeat=false hotkey-overlay-title="Open emoji" { spawn-sh "rofi -show emoji"; }
     
+    // Buffer
+    Mod+V repeat=false hotkey-overlay-title="Open clipboard" { spawn-sh "cliphist list | rofi -dmenu -p Buffer -display-columns 2 | cliphist decode | wl-copy"; }
     
     /* Service */
     
@@ -107,8 +103,8 @@ binds {
     Ctrl+Print { screenshot-window; }
     
     // Volume up/down
-    XF86AudioRaiseVolume { spawn-sh "wpctl set-volume -l 1 @DEFAULT_AUDIO_SINK@ 5%+"; }
-    XF86AudioLowerVolume { spawn-sh "wpctl set-volume -l 1 @DEFAULT_AUDIO_SINK@ 5%-"; }
+    XF86AudioRaiseVolume { spawn-sh "true"; }
+    XF86AudioLowerVolume { spawn-sh "true"; }
     
     
     /* Windows */
@@ -197,10 +193,7 @@ binds {
     Mod+Tab { focus-workspace-previous; }
 }
 
-/* --- Other --- */
+/* Other */
 
 // Screenshot path
 screenshot-path "~/Pictures/Screenshots/Screenshot-%Y-%m-%d-%H-%M-%S.png"
-
-// Wallpapers
-spawn-sh-at-startup "swaybg -i ~/.config/wallpapers/NightCity.jpg"
