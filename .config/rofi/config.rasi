@@ -9,11 +9,12 @@ configuration {
     icon-theme: "Papirus";
     
     sidebar-mode: false;
-    modi: "run,drun";
+    modi: "run,drun,window";
     show-icons: true;
     
     display-run: "Run";
     display-drun: "Apps";
+    display-calc: "Calc";
     display-emoji: "Emoji";
     display-window: "Window";
 }

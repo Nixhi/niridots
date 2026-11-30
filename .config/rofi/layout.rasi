@@ -1,77 +1,102 @@
 // ~/.config/rofi/layout.rasi
 
-// Disable theme
-@theme "/dev/null"
+// Import
+@theme "~/.config/rofi/themes/catppuccin/mocha.rasi"
 
-*{
-    // Color
+* {
     background-color: transparent;
-    text-color: #EBDBB2;
+    text-color: @text;
+}
+
+mainbox {
+    children: [ inputbar, listview, mode-switcher ];
 }
 
 window {
-    border: 3px;
-    padding: 5px;
-    border-radius: 5px;
+    background-color: @base;
+    border-color: @mauve;
     
-    // Color
-    border-color: #FC4E03;
-    background-color: #282828E6;
+    padding: 2px;
+    border: 4px;
+    border-radius: 4px;
 }
 
 inputbar {
-    padding: 8px;
-    border-radius: 5px;
-    children: [prompt, entry];
+    background-color: @base;
+    text-color: @text;
     
-    // Color
-    background-color: #282828E6;
+    border-radius: 4px;
+    padding: 6px;
+    margin: 4px;
 }
 
 prompt {
-    border-radius: 5px;
-    margin: 0 10px 0 5px;
+    background-color: @mauve;
+    text-color: @base;
     
-    // Color
-    text-color: #EBDBB2;
+    border-radius: 4px;
+    padding: 5px 9px 5px 9px;
+    margin: 2px;
 }
 
 entry {
-    placeholder: "Search";
-    margin: 0 10px 0 5px;
+    background-color: @base;
+    text-color: @text;
     
-    // Color
-    text-color: #EBDBB2;
+    padding: 0px;
+    margin: 7px;
 }
 
 listview {
-    lines: 7;
+    background-color: @base;
+    text-color: @text;
+    
+    lines: 6;
     columns: 1;
+    
     scrollbar: false;
     fixed-height: true;
-    
-    // Color
-    text-color: #EBDBB2;
 }
 
 element {
-    padding: 8px;
-    border-radius: 5px;
+    background-color: @base;
+    border-color: 5px;
+    text-color: @text;
     
-    // Color
-    text-color: #EBDBB2;
-    border-color: #282828E6;
+    border-radius: 4px;
+    padding: 8px;
+    margin: 0 0 4px 0;
 }
 
 element selected {
-    border: 0 0 0;
+    background-color: @surface0;
+    text-color: @text;
     
-    // Color
-    text-color: #EBDBB2;
-    background-color: #4D4A4AE6;
+    border: 0 4px 0 4px;
 }
 
 element-icon {
     size: 24px;
     margin: 0 10px 0 0;
+}
+
+button {
+    background-color: @surface0;
+    text-color: @text;
+    
+    border-radius: 4px;
+    padding: 6px 0 6px 0;
+    margin: 4px;
+    
+    vertical-align: 0.5; 
+    horizontal-align: 0.5;
+}
+
+button selected {
+    background-color: @mauve;
+    text-color: @base;
+}
+
+mode-switcher {
+    spacing: 95px;
 }
