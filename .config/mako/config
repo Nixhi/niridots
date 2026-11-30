@@ -1,0 +1,44 @@
+# ~/.config/mako/config
+
+## Include
+include = ~/.config/mako/themes/catppuccin/mocha.conf
+
+## General
+markup=1
+actions=1
+font=JetbrainsMono 10
+
+layer=top
+width=300
+height=150
+padding=15
+
+border-size=1
+border-radius=5
+
+max-visible=5
+anchor=top-right
+icon-location=left
+text-alignment=left
+
+icons=1
+max-icon-size=64
+icon-border-radius=5
+icon-path=/usr/share/icons/Papirus
+
+history=1
+max-history=20
+
+## Notifications
+
+[urgency=low]
+default-timeout=3000
+
+[urgency=normal]
+default-timeout=5000
+
+[urgency=critical]
+default-timeout=0
+
+[mode=do-not-disturb]
+invisible=1
