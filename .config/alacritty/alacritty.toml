@@ -1,14 +1,15 @@
 # ~/.config/alacritty/alacritty.toml
 
 [general]
-import = ['~/.config/alacritty/gruvbox.toml']
+import = ['~/.config/alacritty/themes/catppuccin/mocha.toml']
 live_config_reload = true
 
 [cursor]
-style = {shape = 'Block', blinking = 'Always'}
+style = { shape = 'Block', blinking = 'Always' }
 
 [window]
-opacity = 0.9
+dynamic_padding = true
+opacity = 1.0
 blur = false
 
 [font]
