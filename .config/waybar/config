@@ -4,12 +4,12 @@
     "position": "top",
     "layer": "top",
     "height": 35,
-    "margin-top": 0,
     "margin-left": 4,
     "margin-right": 4,
     "reload_style_on_change": true,
     
     "modules-left": [
+        "custom/menu",
         "niri/workspaces"
     ],
     
@@ -18,14 +18,17 @@
     ],
     
     "modules-right": [
+        "network",
+        "idle_inhibitor",
         "custom/power"
     ],
     
-    // Modules configuration
+    // Builtin
     "niri/workspaces": {
-        "format": "{icon}"
+        "format": "{icon}",
         "ignore-workspaces": ["^([6-9]|[1-9][0-9]+)$"]
     },
+    
     "clock": {
         "interval": 60,
         "format": "{:%H:%M | %d.%m}",
@@ -33,10 +36,10 @@
         "calendar": {
             "mode": "month",
             "format": {
-                "months": "<span color='#cba6f7'><b>{}</b></span>",
-                "weekdays": "<span color='#89b4fa'><b>{}</b></span>",
-                "days": "<span color='#cba6f4'><b>{}</b></span>",
-                "today": "<span color='#f38ba8'><b>{}</b></span>"
+                "months": "<span><b>{}</b></span>",
+                "weekdays": "<span><b>{}</b></span>",
+                "days": "<span><b>{}</b></span>",
+                "today": "<span><b>{}</b></span>"
             }
         },
         "actions": {
@@ -44,6 +47,43 @@
             "on-scroll-up": "shift_up",
             "on-scroll-down": "shift_down"        
         }
+    },
+    "network": {
+        "interval": 1,
+        "tooltip": true,
+        "format-disabled": "{icon} Disabled",
+        "format-disconnected": "{icon} Offline",
+        "format-linked": "{icon} Connected",
+        "format-ethernet": "{icon} Ethernet",
+        "format-wifi": "{icon} {signalStrength}% {frequency}GHz",
+        "tooltip-format-linked": "{icon} {ifname}",
+        "tooltip-format-ethernet": "{icon} {linkSpeed} {ifname} \ueaa1{bandwidthUpBytes} \uea9a{bandwidthDownBytes}",
+        "tooltip-format-wifi": "{icon} {essid} {signalStrength}% {frequency}GHz {ifname} \ueaa1{bandwidthUpBytes} \uea9a{bandwidthDownBytes}",
+        "format-icons": {
+            "disabled": "\udb80\udc1d",
+            "disconnected": "\uead0",
+            "linked": "\uf071",
+            "ethernet": "\uef44",
+            "wifi": "\uf1eb"
+        }
+    },
+    "idle_inhibitor": {
+        "tooltip": true,
+        "format": "{icon}",
+        "tooltip-format-activated": "Idle inhibitor: <span color='#A6E3A1'><b>ON</b></span>",
+        "tooltip-format-deactivated": "Idle inhibitor: <span color='#F38BA8'><b>OFF</b></span>",
+        "format-icons": {
+            "activated": "\uf023",
+            "deactivated": "\uf023"
+        }
+    },
+    
+    // Custom
+    "custom/menu": {
+        "tooltip": true,
+        "format": "\uf31f",
+        "tooltip-format": "Application menu",
+        "on-click": "rofi -show drun"
     },
     "custom/power": {
         "format": "\uf011",
