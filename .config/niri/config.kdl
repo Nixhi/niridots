@@ -15,9 +15,11 @@ animations {
     window-open {
         spring damping-ratio=1.0 stiffness=1250 epsilon=0.0001
     }
+    
     window-resize {
         off
     }
+    
     workspace-switch {
         spring damping-ratio=1.5 stiffness=1000 epsilon=0.0001
     }
@@ -29,22 +31,30 @@ layout {
     shadow {
         off
     }
+    
     tab-indicator {
         on
         place-within-column
     }
+    
     focus-ring { 
         off
         width 4
     }
+    
     border {
         on
         width 4
     }
 }
 
+input {
+    focus-follows-mouse
+}
+
 recent-windows {
     on
+    
     highlight {
         padding 30
     }
