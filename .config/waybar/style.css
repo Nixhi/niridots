@@ -25,7 +25,6 @@ menu {
     padding: 4px;
     margin: 1px;
 }
-
 menuitem {
     background: @surface0;
     color: @text;
@@ -35,7 +34,6 @@ menuitem {
 
     transition: background 0.1s ease, color 0.1s ease;
 }
-
 menuitem:hover {
     background: @red;
     color: @base;
@@ -51,7 +49,6 @@ tooltip {
     box-shadow: none;
     text-shadow: none;
 }
-
 tooltip label {
     background: none;
     color: @text;
@@ -64,16 +61,15 @@ tooltip label {
 }
 
 
-/* Builtin */
+/* Builtin modules */
 
 #workspaces {
     padding: 3px 1px;
-    margin: 0px;
+    margin: 0 0 0 3px;
     
     box-shadow: none;
     text-shadow: none;
 }
-
 #workspaces button {
     background: @base;
     color: @subtext0;
@@ -83,7 +79,6 @@ tooltip label {
     box-shadow: none;
     text-shadow: none;
 }
-
 #workspaces button:hover {
     background: @surface1;
     color: @text;
@@ -91,18 +86,16 @@ tooltip label {
     box-shadow: none;
     text-shadow: none;
 }
-
-#workspaces button label {
-    padding: 0 3px;
-    margin: 0px;
+#workspaces button.focused {
+    background: @mauve;
+    color: @base;
     
     box-shadow: none;
     text-shadow: none;
 }
-
-#workspaces button.focused {
-    background: @mauve;
-    color: @base;
+#workspaces button label {
+    padding: 0 3px;
+    margin: 0px;
     
     box-shadow: none;
     text-shadow: none;
@@ -120,7 +113,6 @@ tooltip label {
     
     transition: background 0.30s ease, color 0.30s ease;
 }
-
 #clock:hover {
     background: @surface1;
     
@@ -133,14 +125,13 @@ tooltip label {
     color: @base;
     
     padding: 5px;
-    margin: 3px;
+    margin: 3px 3px 3px 1px;
     
     box-shadow: none;
     text-shadow: none;
     
     transition: background 0.30s ease, color 0.30s ease;
 }
-
 #network:hover {
     background: alpha(@sapphire, 0.70);
     color: @base;
@@ -148,18 +139,16 @@ tooltip label {
     box-shadow: none;
     text-shadow: none;
 }
-
 #network.linked {
     background: @yellow;
     color: @base;
     
     padding: 5px;
-    margin: 3px;
+    margin: 3px 3px 3px 1px;
     
     box-shadow: none;
     text-shadow: none;
 }
-
 #network.linked:hover {
     background: alpha(@yellow, 0.70);
     color: @base;
@@ -173,14 +162,13 @@ tooltip label {
     color: @base;
     
     padding: 0 13px;
-    margin: 3px 1px;
+    margin: 3px 3px 3px 1px;
     
     box-shadow: none;
     text-shadow: none;
     
     transition: background 0.30s ease, color 0.30s ease;
 }
-
 #idle_inhibitor:hover {
     background: alpha(@maroon, 0.70);
     color: @base;
@@ -188,7 +176,6 @@ tooltip label {
     box-shadow: none;
     text-shadow: none;
 }
-
 #idle_inhibitor.activated {
     background: @sapphire;
     color: @base;
@@ -196,7 +183,6 @@ tooltip label {
     box-shadow: none;
     text-shadow: none;
 }
-
 #idle_inhibitor.activated:hover {
     background: alpha(@sapphire, 0.70);
     color: @base;
@@ -206,7 +192,7 @@ tooltip label {
 }
 
 
-/* Custom */
+/* Custom modules */
 
 #custom-menu {
     background: @mauve;
@@ -215,14 +201,13 @@ tooltip label {
     font-size: 17px;
     
     padding: 0 16px;
-    margin: 3px;
+    margin: 3px 0 3px 3px;
     
     box-shadow: none;
     text-shadow: none;
     
     transition: background 0.30s ease, color 0.30s ease;
 }
-
 box:hover > #custom-menu {
     background: alpha(@mauve, 0.70);
     color: @surface0;
@@ -236,14 +221,13 @@ box:hover > #custom-menu {
     color: @surface0;
     
     padding: 0 12px;
-    margin: 3px;
-
+    margin: 3px 3px 3px 1px;
+    
     box-shadow: none;
     text-shadow: none;
     
     transition: background 0.30s ease, color 0.30s ease;
 }
-
 box:hover > #custom-power {
     background: alpha(@maroon, 0.70);
     color: @surface0;
