@@ -80,19 +80,19 @@ binds {
     /* Programs */
     
     // Terminal
-    Mod+T repeat=false hotkey-overlay-title="Open a Terminal" { spawn "foot"; }
+    Mod+T repeat=false hotkey-overlay-title="Open a Terminal" { spawn "xdg-terminal-exec"; }
     
     // Lock Screen
     Mod+L repeat=false hotkey-overlay-title="Lock the Desktop" { spawn "swaylock"; }
     
     // Launcher
-    Mod+E repeat=false hotkey-overlay-title="Run an Launcher" { spawn-sh "rofi -show drun"; }
+    Mod+E repeat=false hotkey-overlay-title="Run an Launcher" { spawn "rofi" "-show" "drun"; }
     
     // Emoji
-    Mod+Period repeat=false hotkey-overlay-title="Open emoji" { spawn-sh "rofi -show emoji"; }
+    Mod+Period repeat=false hotkey-overlay-title="Open emoji picker" { spawn "rofi" "-show" "emoji"; }
     
     // Buffer
-    Mod+V repeat=false hotkey-overlay-title="Open clipboard" { spawn-sh "cliphist list | rofi -dmenu -p Buffer -display-columns 2 | cliphist decode | wl-copy"; }
+    Mod+V repeat=false hotkey-overlay-title="Show clipboard" { spawn-sh "cliphist list | rofi -dmenu -p Buffer -display-columns 2 | cliphist decode | wl-copy"; }
     
     /* Service */
     
@@ -112,9 +112,9 @@ binds {
     Shift+Print { screenshot-screen; }
     Ctrl+Print { screenshot-window; }
     
-    // Volume up/down
-    XF86AudioRaiseVolume { spawn-sh "true"; }
-    XF86AudioLowerVolume { spawn-sh "true"; }
+    // Media keys
+    //XF86AudioRaiseVolume { spawn-sh ""; }
+    //XF86AudioLowerVolume { spawn-sh ""; }
     
     
     /* Windows */
